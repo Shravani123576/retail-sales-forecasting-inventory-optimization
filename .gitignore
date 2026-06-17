@@ -9,4 +9,8 @@ __pycache__/
 .idea/
 .vscode/
 
+data/*.csv
+outputs/*.csv
+models/*.pkl
+
 *.pkl
